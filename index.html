@@ -1,0 +1,67 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Livrinho de Jesus com o nome da criança</title><meta name="description" content="Livrinho digital da ovelhinha perdida com o nome, o cabelo e a cor da pele da criança. Veja a prévia grátis."><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap"><link rel="stylesheet" href="livro.css">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:19px/1.55 Andika,"Trebuchet MS",sans-serif;color:#2b2a45;background:#fffcf3;padding-bottom:88px}
+h1,h2,h3{font-family:"Baloo 2",sans-serif;line-height:1;margin:0;color:#1f3f73;text-wrap:balance}h1{font-size:clamp(40px,5.4vw,68px);font-weight:800}h2{font-size:clamp(34px,4.4vw,54px);font-weight:800}h3{font-size:26px;font-weight:700;line-height:1.1}p{margin:0;max-width:60ch}
+.w{max-width:1120px;margin:auto;padding:0 22px}.topo{background:linear-gradient(#bfe6ee,#eef5dc);padding:44px 0 96px;position:relative}
+.topo .w{display:grid;grid-template-columns:1fr minmax(320px,500px);gap:26px 56px;align-items:center}.topo header{display:grid;gap:16px}.topo form{align-self:start}
+.onda:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:46px;background:var(--prox);border-radius:50% 50% 0 0/100% 100% 0 0}
+.livro{grid-row:1/3;grid-column:2;min-width:0}.livro .folha{border-radius:10px 20px 20px 10px;box-shadow:0 24px 50px rgba(31,63,115,.3)}
+label,legend{font-weight:700;display:block;margin:0 0 6px;padding:0}fieldset{border:0;padding:0;margin:14px 0 0;min-width:0}
+input[type=text]{width:100%;font:inherit;font-size:22px;padding:12px 16px;border:2px solid #6f9fb0;border-radius:14px;background:#fff;color:inherit}
+.linha{display:flex;flex-wrap:wrap;gap:0 30px}.op{display:flex;flex-wrap:wrap;gap:8px}.op label{margin:0;font-weight:400;cursor:pointer;position:relative}.op input{position:absolute;opacity:0;inset:0}
+.op span{display:grid;place-items:center;min-height:44px;padding:4px 15px;border-radius:12px;background:#fff;border:2px solid #a9cbd1}.op .cor span{width:44px;height:44px;padding:0;border-radius:50%;background:var(--c);border-color:#fff}
+.op input:checked+span{border-color:#d2453b;box-shadow:0 0 0 2px #d2453b}.op input:focus-visible+span,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1f3f73;outline-offset:3px}
+.nav span{white-space:nowrap}.nav{display:flex;gap:12px;align-items:center;justify-content:center;margin:16px 0 0}.nav button{font:700 17px/1 Andika,sans-serif;min-height:46px;padding:0 18px;border-radius:13px;background:#fff;color:#1f3f73;border:2px solid #1f3f73;cursor:pointer}.nav button:disabled{opacity:.35}
+.comprar{font:800 23px/1.1 "Baloo 2",sans-serif;display:inline-grid;place-items:center;min-height:58px;padding:6px 28px 2px;border-radius:16px;background:#cc3f35;color:#fff;text-decoration:none;border:0;cursor:pointer}.comprar:hover{background:#b5342b}
+.fim{display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;aspect-ratio:1;background:#14244f;color:#fff;border-radius:10px 20px 20px 10px;padding:9%;box-shadow:0 24px 50px rgba(31,63,115,.3)}.fim h3{color:#ffd777;font-size:32px}
+.noite{background:#14244f;color:#fff;padding:70px 0 120px;position:relative}.noite h2{color:#fff}.noite .w{display:grid;grid-template-columns:minmax(280px,440px) 1fr;gap:56px;align-items:center}.noite img{width:100%;display:block;border-radius:24px;aspect-ratio:1/.8;object-fit:cover;object-position:50% 20%}.noite div div,.noite .t{display:grid;gap:18px}
+.tem{padding:60px 0 80px}.tem .w{display:grid;grid-template-columns:1fr 1.25fr;gap:26px 60px}.tem ul{list-style:none;margin:0;padding:0;display:grid;gap:22px}.tem li{padding-left:22px;border-left:6px solid #ffc94d}
+.oferta{background:linear-gradient(#ffd9b8,#ffefd9);padding:70px 0 90px;position:relative}.oferta .w{display:grid;grid-template-columns:1fr minmax(280px,440px);gap:56px;align-items:center}.oferta .t{display:grid;gap:18px;justify-items:start}.oferta img{width:100%;display:block;border-radius:24px;aspect-ratio:1/.8;object-fit:cover;object-position:50% 25%}.preco{font:800 64px/1 "Baloo 2",sans-serif;color:#1f3f73}
+.duv{padding:50px 0 60px}.duv .w{max-width:800px}.duv h2{margin-bottom:22px}details{border-top:2px solid #e2dcc8;padding:16px 0}summary{font-weight:700;cursor:pointer;font-size:20px}details p{padding-top:10px}
+footer{padding:0 0 30px;font-size:16px}
+.barra{position:fixed;inset:auto 0 0;background:#fffcf3;box-shadow:0 -6px 24px rgba(31,63,115,.18);z-index:5}.barra .w{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:14px;position:relative}.barra b{font:800 30px/1 "Baloo 2",sans-serif;color:#1f3f73}.barra .comprar{min-height:50px;font-size:20px;padding:6px 22px 2px}
+.barra .trilha{flex:1;height:52px;position:relative;pointer-events:none;background:linear-gradient(#bfe0ea 62%,#7fb878 62%);border-radius:14px;padding:0}.trilha svg{position:absolute;bottom:3px;left:0;width:60px;height:48px;overflow:visible;transform:translateX(var(--x,0px))}
+#recado{position:fixed;left:50%;bottom:150px;translate:-50% 0;background:#1f3f73;color:#fff;border-radius:14px;padding:12px 20px;z-index:9;width:max-content;max-width:90vw}#recado:empty{display:none}
+@media(max-width:560px){body{padding-bottom:112px}.barra .w{flex-wrap:wrap;gap:0 14px;padding-bottom:10px}.barra .trilha{order:-1;flex:0 0 calc(100% + 44px);margin:0 -22px;height:36px;border-radius:0}.trilha svg{width:38px;height:30px}.nav{gap:8px}.nav button{padding:0 13px}}
+@media(max-width:860px){.topo{padding-top:26px}.topo .w,.noite .w,.tem .w,.oferta .w{grid-template-columns:minmax(0,1fr);gap:26px}.livro{grid-row:auto;grid-column:auto;order:2}.topo form{order:3}.noite img,.oferta img{max-width:520px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<section class="topo onda" style="--prox:#14244f"><div class="w">
+<header><h1>Um livrinho de Jesus com o nome do seu filho</h1><p>A criança entra na história da ovelhinha perdida e descobre como é importante para Deus. Escreva o nome e veja as primeiras páginas, sem pagar nada.</p></header>
+<div class="livro"><div id="pag" aria-live="polite"></div><div class="nav"><button type="button" id="volta">Voltar</button><span id="n"></span><button type="button" id="vai">Próxima</button></div></div>
+<form id="f" autocomplete="off"><label for="nome">Nome da criança</label><input type="text" id="nome" maxlength="16" value="Helena">
+<div class="linha"><fieldset><legend>Personagem</legend><div class="op" id="genero"></div></fieldset><fieldset><legend>Cor da pele</legend><div class="op" id="pele"></div></fieldset></div>
+<div class="linha"><fieldset><legend>Cabelo</legend><div class="op" id="cabelo"></div></fieldset><fieldset><legend>Cor do cabelo</legend><div class="op" id="cor"></div></fieldset></div></form>
+</div></section>
+<section class="noite onda" style="--prox:#fffcf3"><div class="w"><img src="img/busca.svg" alt="O pastor caminha de noite com uma lamparina, procurando a ovelhinha" loading="lazy"><div class="t"><h2>O pastor foi buscar a que faltava</h2><p>Eram cem ovelhinhas, e uma se perdeu. O pastor acendeu a lamparina e não desistiu até achar.</p><p>É a história que Jesus contou em Lucas 15, em palavras simples, para ler junto antes de dormir.</p></div></div></section>
+<section class="tem"><div class="w"><h2>O que vem no livrinho</h2><ul>
+<li><h3>12 páginas ilustradas</h3><p>Com o nome da criança na capa e na história.</p></li>
+<li><h3>Dedicatória de quem dá o presente</h3><p>Por exemplo: “Com carinho, vovó Lúcia”.</p></li>
+<li><h3>Leitura em voz alta</h3><p>Aperte um botão e o celular ou computador lê a história, usando a voz do próprio aparelho.</p></li>
+<li><h3>PDF para guardar ou imprimir</h3><p>Em formato quadrado, de 21 por 21 centímetros.</p></li>
+<li><h3>Oração de boa noite</h3><p>Curtinha, para fazer junto na última página.</p></li></ul></div></section>
+<section class="oferta" id="comprar"><div class="w"><div class="t"><h2>Leve <span id="nm">Helena</span> para dentro da história</h2><div class="preco">R$ 29,90</div><p>Pagamento único. Livrinho digital: você recebe o acesso pela internet, e nada chega pelo correio.</p><a class="comprar" data-c href="#comprar">Quero o livrinho completo</a><p>Você pode desistir em até 7 dias e receber o dinheiro de volta.</p></div><img src="img/volta.svg" alt="O pastor volta para casa sorrindo, com a ovelhinha nos ombros" loading="lazy"></div></section>
+<section class="duv"><div class="w"><h2>Dúvidas</h2>
+<details><summary>Como recebo o livrinho?</summary><p>Depois do pagamento aprovado, você recebe o link do livrinho completo. É só abrir, conferir o nome e ler, ouvir ou salvar em PDF.</p></details>
+<details><summary>Preciso mandar foto da criança?</summary><p>Não. Você escolhe o personagem, o cabelo e a cor da pele. O nome fica só no seu aparelho.</p></details>
+<details><summary>E se eu errar o nome?</summary><p>Você muda na hora, no próprio livrinho.</p></details>
+<details><summary>Serve para mais de uma criança da família?</summary><p>Sim. Troque o nome e salve um PDF para cada uma.</p></details>
+<details><summary>Funciona no celular?</summary><p>Sim, pelo navegador, sem instalar aplicativo. A leitura em voz alta depende da voz que já vem no aparelho.</p></details></div></section>
+<footer><div class="w"><p id="pe"></p></div></footer>
+<div class="barra"><div class="w"><b>R$ 29,90</b><div class="trilha" id="trilha"></div><a class="comprar" data-c href="#comprar">Quero o livrinho</a></div></div><div id="recado" role="status"></div>
+<script src="previa.js"></script><script>
+const CONFIG={"linkPagamento":"","contato":"","vendedor":""};const $=i=>document.getElementById(i);let i=0,g={};try{g=JSON.parse(localStorage.getItem('livrinho-escolha')||'{}')}catch(e){}
+const ops={genero:[['menina','Menina'],['menino','Menino']],pele:PELES.map((c,n)=>[String(n),'Tom '+(n+1),c]),cabelo:[['cacheado','Cacheado'],['liso','Liso'],['curto','Curto'],['trancas','Tranças']],cor:Object.entries(CABELOS).map(([n,c])=>[n,n[0].toUpperCase()+n.slice(1),c])},pad={genero:'menina',pele:'1',cabelo:'cacheado',cor:'castanho'};
+for(const k in ops)$(k).innerHTML=ops[k].map(o=>`<label class="${o[2]?'cor':''}"><input type="radio" name="${k}" value="${o[0]}" aria-label="${o[1]}" ${o[0]===(g[k]||pad[k])?'checked':''}><span style="--c:${o[2]||''}">${o[2]?'':o[1]}</span></label>`).join('');if(g.nome)$('nome').value=g.nome;
+const v=n=>document.querySelector(`input[name=${n}]:checked`).value,nome=()=>$('nome').value.trim().replace(/\s+/g,' ')||'Seu filho';
+function mostra(){const k={nome:nome(),genero:v('genero'),pele:PELES[+v('pele')],cabelo:v('cabelo'),corCabelo:CABELOS[v('cor')],de:''};$('pag').innerHTML=i<FOLHAS.length?folha(i,k):'<div class="fim"><h3>E a ovelhinha?</h3><p>A história continua no livrinho completo, com mais 9 páginas.</p><a class="comprar" data-c href="#comprar">Quero o livrinho</a></div>';$('n').textContent=i<FOLHAS.length?`Prévia, ${i+1} de ${FOLHAS.length}`:'Fim da prévia';$('volta').disabled=!i;$('vai').disabled=i===FOLHAS.length;$('nm').textContent=nome();liga()}
+function liga(){document.querySelectorAll('[data-c]').forEach(a=>{if(CONFIG.linkPagamento)a.href=CONFIG.linkPagamento})}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-c]');if(a&&!CONFIG.linkPagamento&&a.closest('#comprar')){e.preventDefault();$('recado').textContent='O pagamento ainda não foi ligado nesta página de teste.';setTimeout(()=>$('recado').textContent='',3500)}});
+$('vai').onclick=()=>{i++;mostra()};$('volta').onclick=()=>{i--;mostra()};$('f').onsubmit=e=>e.preventDefault();$('f').oninput=e=>{if(i===FOLHAS.length||i===undefined)i=0;mostra();try{localStorage.setItem('livrinho-escolha',JSON.stringify({nome:$('nome').value.trim(),genero:v('genero'),pele:v('pele'),cabelo:v('cabelo'),cor:v('cor')}))}catch(x){}};
+$('pe').textContent=[CONFIG.vendedor,CONFIG.contato,'História inspirada em Lucas 15.3-7 e João 10.3.'].filter(Boolean).join(' ');
+const T=$('trilha'),ov=f=>`<svg viewBox="-90 -135 190 140" aria-hidden="true">${bebe({feliz:f}).replace(/filter="[^"]*"/g,'')}</svg>`;let feliz=null;
+function anda(){const m=document.documentElement.scrollHeight-innerHeight,o=$('comprar').getBoundingClientRect().top+scrollY,p=Math.max(0,Math.min(1,scrollY/Math.min(m,Math.max(1,o-80)))),fz=p>.97;if(fz!==feliz){feliz=fz;T.innerHTML=ov(fz)}T.style.setProperty('--x',p*Math.max(0,T.clientWidth-T.firstChild.clientWidth)+'px')}
+addEventListener('scroll',()=>requestAnimationFrame(anda),{passive:true});addEventListener('resize',anda);mostra();anda();
+</script></body></html>
