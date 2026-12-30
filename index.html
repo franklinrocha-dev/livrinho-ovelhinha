@@ -52,7 +52,7 @@ footer{padding:0 0 30px;font-size:16px}
 <footer><div class="w"><p id="pe"></p></div></footer>
 <div class="barra"><div class="w"><b>R$ 29,90</b><div class="trilha" id="trilha"></div><a class="comprar" data-c href="#comprar">Quero o livrinho</a></div></div><div id="recado" role="status"></div>
 <script src="previa.js"></script><script>
-const CONFIG={"linkPagamento":"","contato":"","vendedor":""};const $=i=>document.getElementById(i);let i=0,g={};try{g=JSON.parse(localStorage.getItem('livrinho-escolha')||'{}')}catch(e){}
+const CONFIG={"linkPagamento":"https://pay.cakto.com.br/gqxcyxb_1586137","contato":"","vendedor":""};const $=i=>document.getElementById(i);let i=0,g={};try{g=JSON.parse(localStorage.getItem('livrinho-escolha')||'{}')}catch(e){}
 const ops={genero:[['menina','Menina'],['menino','Menino']],pele:PELES.map((c,n)=>[String(n),'Tom '+(n+1),c]),cabelo:[['cacheado','Cacheado'],['liso','Liso'],['curto','Curto'],['trancas','Tranças']],cor:Object.entries(CABELOS).map(([n,c])=>[n,n[0].toUpperCase()+n.slice(1),c])},pad={genero:'menina',pele:'1',cabelo:'cacheado',cor:'castanho'};
 for(const k in ops)$(k).innerHTML=ops[k].map(o=>`<label class="${o[2]?'cor':''}"><input type="radio" name="${k}" value="${o[0]}" aria-label="${o[1]}" ${o[0]===(g[k]||pad[k])?'checked':''}><span style="--c:${o[2]||''}">${o[2]?'':o[1]}</span></label>`).join('');if(g.nome)$('nome').value=g.nome;
 const v=n=>document.querySelector(`input[name=${n}]:checked`).value,nome=()=>$('nome').value.trim().replace(/\s+/g,' ')||'Seu filho';
